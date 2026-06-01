@@ -41,3 +41,15 @@ Content-Type: application/json
 
 ### Delete game
 DELETE http://localhost:3000/games/6a107d71656c6c70b56b04ab HTTP/1.1
+
+
+
+# --test for IGDB API (unrelated to the project)-------------
+
+####
+POST https://id.twitch.tv/oauth2/token?client_id=ja68x29m8371283fsk247joyfxuw04&client_secret=en6l1r2d3i2133hjswa2qkuzvmwgdo&grant_type=client_credentials
+###
+post https://api.igdb.com/v4/games
+Client-ID: ja68x29m8371283fsk247joyfxuw04
+Authorization: Bearer qbmzdloytx3t1a50r14zz8cnx3aanr
+Body: "fields *; where id = 1038;"
