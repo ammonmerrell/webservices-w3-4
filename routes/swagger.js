@@ -5,5 +5,3 @@ router.use('/api-docs', swaggerUI.serve);
 router.get('/api-docs', swaggerUI.setup(swaggerDocument));
 
 module.exports = router
-
-
